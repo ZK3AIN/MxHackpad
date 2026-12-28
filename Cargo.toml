@@ -13,7 +13,7 @@ license = "MIT OR Apache-2.0"
 rmk = { version = "0.9", default-features = false, features = [
    # "esp32s3",
     "log",
-   ## "storage",
+   # "storage",
    # "vial",
 ] }
 embassy-executor = { version = "0.10" }
